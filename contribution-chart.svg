@@ -72,32 +72,32 @@
     
     
 
-    <text x="46" y="359.0" class="axis-num" text-anchor="end">250</text>
-    <line x1="54" y1="355.0" x2="64" y2="355.0" stroke="#0F172A" stroke-width="2"/>
-    <line x1="60" y1="355.0" x2="560" y2="355.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="46" y="358.9" class="axis-num" text-anchor="end">267</text>
+    <line x1="54" y1="354.9" x2="64" y2="354.9" stroke="#0F172A" stroke-width="2"/>
+    <line x1="60" y1="354.9" x2="560" y2="354.9" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
     
 
-    <text x="46" y="304.0" class="axis-num" text-anchor="end">500</text>
-    <line x1="54" y1="300.0" x2="64" y2="300.0" stroke="#0F172A" stroke-width="2"/>
-    <line x1="60" y1="300.0" x2="560" y2="300.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="46" y="304.1" class="axis-num" text-anchor="end">533</text>
+    <line x1="54" y1="300.1" x2="64" y2="300.1" stroke="#0F172A" stroke-width="2"/>
+    <line x1="60" y1="300.1" x2="560" y2="300.1" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
     
 
-    <text x="46" y="249.0" class="axis-num" text-anchor="end">750</text>
+    <text x="46" y="249.0" class="axis-num" text-anchor="end">800</text>
     <line x1="54" y1="245.0" x2="64" y2="245.0" stroke="#0F172A" stroke-width="2"/>
     <line x1="60" y1="245.0" x2="560" y2="245.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
     
 
-    <text x="46" y="194.0" class="axis-num" text-anchor="end">1000</text>
-    <line x1="54" y1="190.0" x2="64" y2="190.0" stroke="#0F172A" stroke-width="2"/>
-    <line x1="60" y1="190.0" x2="560" y2="190.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="46" y="193.9" class="axis-num" text-anchor="end">1067</text>
+    <line x1="54" y1="189.9" x2="64" y2="189.9" stroke="#0F172A" stroke-width="2"/>
+    <line x1="60" y1="189.9" x2="560" y2="189.9" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
     
 
-    <text x="46" y="139.0" class="axis-num" text-anchor="end">1250</text>
-    <line x1="54" y1="135.0" x2="64" y2="135.0" stroke="#0F172A" stroke-width="2"/>
-    <line x1="60" y1="135.0" x2="560" y2="135.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="46" y="139.1" class="axis-num" text-anchor="end">1333</text>
+    <line x1="54" y1="135.1" x2="64" y2="135.1" stroke="#0F172A" stroke-width="2"/>
+    <line x1="60" y1="135.1" x2="560" y2="135.1" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
     
 
-    <text x="46" y="84.0" class="axis-num" text-anchor="end">1500</text>
+    <text x="46" y="84.0" class="axis-num" text-anchor="end">1600</text>
     <line x1="54" y1="80.0" x2="64" y2="80.0" stroke="#0F172A" stroke-width="2"/>
     <line x1="60" y1="80.0" x2="560" y2="80.0" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
     
@@ -115,15 +115,15 @@
 <text x="498.2" y="434" class="axis-label" text-anchor="middle">Nov</text>
 <text x="540.0" y="434" class="axis-label" text-anchor="middle">Dec</text>
 
-    <path d="M 80 409.3 C 94.6 409.3, 107.2 390.6, 121.8 390.6 C 136.5 390.6, 149.0 366.0, 163.6 366.0 C 178.3 366.0, 190.8 340.7, 205.5 340.7 C 220.1 340.7, 232.6 338.9, 247.3 338.9 C 261.9 338.9, 274.5 329.3, 289.1 329.3 C 303.7 329.3, 316.3 261.1, 330.9 261.1 C 345.5 261.1, 358.1 211.8, 372.7 211.8 C 387.4 211.8, 399.9 170.0, 414.5 170.0 C 429.2 170.0, 441.7 133.5, 456.4 133.5 C 471.0 133.5, 483.5 99.8, 498.2 99.8 C 512.8 99.8, 525.4 80.0, 540.0 80.0" fill="none" stroke="#DC2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M 80 409.3 C 94.6 409.3, 107.2 390.6, 121.8 390.6 C 136.5 390.6, 149.0 366.0, 163.6 366.0 C 178.3 366.0, 190.8 340.7, 205.5 340.7 C 220.1 340.7, 232.6 338.9, 247.3 338.9 C 261.9 338.9, 274.5 329.3, 289.1 329.3 C 303.7 329.3, 316.3 261.1, 330.9 261.1 C 345.5 261.1, 358.1 211.8, 372.7 211.8 C 387.4 211.8, 399.9 170.0, 414.5 170.0 C 429.2 170.0, 441.7 133.5, 456.4 133.5 C 471.0 133.5, 483.5 99.8, 498.2 99.8 C 512.8 99.8, 525.4 80.0, 540.0 80.0" fill="none" stroke="transparent" stroke-width="25" stroke-linecap="round"/>
+    <path d="M 80 409.4 C 94.6 409.4, 107.2 391.9, 121.8 391.9 C 136.5 391.9, 149.0 368.8, 163.6 368.8 C 178.3 368.8, 190.8 345.0, 205.5 345.0 C 220.1 345.0, 232.6 343.4, 247.3 343.4 C 261.9 343.4, 274.5 334.3, 289.1 334.3 C 303.7 334.3, 316.3 270.4, 330.9 270.4 C 345.5 270.4, 358.1 224.2, 372.7 224.2 C 387.4 224.2, 399.9 185.0, 414.5 185.0 C 429.2 185.0, 441.7 150.7, 456.4 150.7 C 471.0 150.7, 483.5 119.2, 498.2 119.2 C 512.8 119.2, 525.4 97.5, 540.0 97.5" fill="none" stroke="#DC2626" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 80 409.4 C 94.6 409.4, 107.2 391.9, 121.8 391.9 C 136.5 391.9, 149.0 368.8, 163.6 368.8 C 178.3 368.8, 190.8 345.0, 205.5 345.0 C 220.1 345.0, 232.6 343.4, 247.3 343.4 C 261.9 343.4, 274.5 334.3, 289.1 334.3 C 303.7 334.3, 316.3 270.4, 330.9 270.4 C 345.5 270.4, 358.1 224.2, 372.7 224.2 C 387.4 224.2, 399.9 185.0, 414.5 185.0 C 429.2 185.0, 441.7 150.7, 456.4 150.7 C 471.0 150.7, 483.5 119.2, 498.2 119.2 C 512.8 119.2, 525.4 97.5, 540.0 97.5" fill="none" stroke="transparent" stroke-width="25" stroke-linecap="round"/>
 
     
     <g class="node-group">
       <title>Jan 2026: +3 commits (3 total)</title>
-      <text x="80.0" y="397.3" class="stat-num" text-anchor="middle">3</text>
-      <circle cx="80.0" cy="409.3" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(80.0, 371.3)">
+      <text x="80.0" y="397.4" class="stat-num" text-anchor="middle">3</text>
+      <circle cx="80.0" cy="409.4" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(80.0, 371.4)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Jan 2026: +3 (3 Total)</text>
       </g>
@@ -131,9 +131,9 @@
 
     <g class="node-group">
       <title>Feb 2026: +85 commits (88 total)</title>
-      <text x="121.8" y="378.6" class="stat-num" text-anchor="middle">88</text>
-      <circle cx="121.8" cy="390.6" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(121.8, 352.6)">
+      <text x="121.8" y="379.9" class="stat-num" text-anchor="middle">88</text>
+      <circle cx="121.8" cy="391.9" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(121.8, 353.9)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Feb 2026: +85 (88 Total)</text>
       </g>
@@ -141,9 +141,9 @@
 
     <g class="node-group">
       <title>Mar 2026: +112 commits (200 total)</title>
-      <text x="163.6" y="354.0" class="stat-num" text-anchor="middle">200</text>
-      <circle cx="163.6" cy="366.0" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(163.6, 328.0)">
+      <text x="163.6" y="356.8" class="stat-num" text-anchor="middle">200</text>
+      <circle cx="163.6" cy="368.8" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(163.6, 330.8)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Mar 2026: +112 (200 Total)</text>
       </g>
@@ -151,9 +151,9 @@
 
     <g class="node-group">
       <title>Apr 2026: +115 commits (315 total)</title>
-      <text x="205.5" y="328.7" class="stat-num" text-anchor="middle">315</text>
-      <circle cx="205.5" cy="340.7" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(205.5, 302.7)">
+      <text x="205.5" y="333.0" class="stat-num" text-anchor="middle">315</text>
+      <circle cx="205.5" cy="345.0" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(205.5, 307.0)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Apr 2026: +115 (315 Total)</text>
       </g>
@@ -161,9 +161,9 @@
 
     <g class="node-group">
       <title>May 2026: +8 commits (323 total)</title>
-      <text x="247.3" y="326.9" class="stat-num" text-anchor="middle">323</text>
-      <circle cx="247.3" cy="338.9" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(247.3, 300.9)">
+      <text x="247.3" y="331.4" class="stat-num" text-anchor="middle">323</text>
+      <circle cx="247.3" cy="343.4" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(247.3, 305.4)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">May 2026: +8 (323 Total)</text>
       </g>
@@ -171,9 +171,9 @@
 
     <g class="node-group">
       <title>Jun 2026: +44 commits (367 total)</title>
-      <text x="289.1" y="317.3" class="stat-num" text-anchor="middle">367</text>
-      <circle cx="289.1" cy="329.3" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(289.1, 291.3)">
+      <text x="289.1" y="322.3" class="stat-num" text-anchor="middle">367</text>
+      <circle cx="289.1" cy="334.3" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(289.1, 296.3)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Jun 2026: +44 (367 Total)</text>
       </g>
@@ -181,9 +181,9 @@
 
     <g class="node-group">
       <title>Jul 2026: +310 commits (677 total)</title>
-      <text x="330.9" y="249.1" class="stat-num" text-anchor="middle">677</text>
-      <circle cx="330.9" cy="261.1" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(330.9, 223.1)">
+      <text x="330.9" y="258.4" class="stat-num" text-anchor="middle">677</text>
+      <circle cx="330.9" cy="270.4" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(330.9, 232.4)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Jul 2026: +310 (677 Total)</text>
       </g>
@@ -191,9 +191,9 @@
 
     <g class="node-group">
       <title>Aug 2026: +224 commits (901 total)</title>
-      <text x="372.7" y="199.8" class="stat-num" text-anchor="middle">901</text>
-      <circle cx="372.7" cy="211.8" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(372.7, 173.8)">
+      <text x="372.7" y="212.2" class="stat-num" text-anchor="middle">901</text>
+      <circle cx="372.7" cy="224.2" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(372.7, 186.2)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Aug 2026: +224 (901 Total)</text>
       </g>
@@ -201,9 +201,9 @@
 
     <g class="node-group">
       <title>Sep 2026: +190 commits (1091 total)</title>
-      <text x="414.5" y="158.0" class="stat-num" text-anchor="middle">1091</text>
-      <circle cx="414.5" cy="170.0" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(414.5, 132.0)">
+      <text x="414.5" y="173.0" class="stat-num" text-anchor="middle">1091</text>
+      <circle cx="414.5" cy="185.0" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(414.5, 147.0)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sep 2026: +190 (1091 Total)</text>
       </g>
@@ -211,9 +211,9 @@
 
     <g class="node-group">
       <title>Oct 2026: +166 commits (1257 total)</title>
-      <text x="456.4" y="121.5" class="stat-num" text-anchor="middle">1257</text>
-      <circle cx="456.4" cy="133.5" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(456.4, 95.5)">
+      <text x="456.4" y="138.7" class="stat-num" text-anchor="middle">1257</text>
+      <circle cx="456.4" cy="150.7" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(456.4, 112.7)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Oct 2026: +166 (1257 Total)</text>
       </g>
@@ -221,21 +221,21 @@
 
     <g class="node-group">
       <title>Nov 2026: +153 commits (1410 total)</title>
-      <text x="498.2" y="87.8" class="stat-num" text-anchor="middle">1410</text>
-      <circle cx="498.2" cy="99.8" r="5" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(498.2, 61.8)">
+      <text x="498.2" y="107.2" class="stat-num" text-anchor="middle">1410</text>
+      <circle cx="498.2" cy="119.2" r="5" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(498.2, 81.2)">
         <rect x="-80" y="-16" width="160" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" />
         <text x="0" y="4" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Nov 2026: +153 (1410 Total)</text>
       </g>
     </g>
 
     <g class="node-group">
-      <title>Dec 2026: +90 commits (1500 total)</title>
-      <text x="540.0" y="68.0" class="stat-num" text-anchor="middle">1500</text>
-      <circle cx="540.0" cy="80.0" r="7" class="node-dot" fill="#DC2626"/>
-      <g class="tooltip-box" transform="translate(460.0, 42.0)">
+      <title>Dec 2026: +105 commits (1515 total)</title>
+      <text x="540.0" y="85.5" class="stat-num" text-anchor="middle">1515</text>
+      <circle cx="540.0" cy="97.5" r="7" class="node-dot" fill="#DC2626"/>
+      <g class="tooltip-box" transform="translate(460.0, 59.5)">
         <rect x="-85" y="-16" width="170" height="30" rx="5" fill="#0F172A" fill-opacity="0.95" stroke="#DC2626" stroke-width="1.5"/>
-        <text x="0" y="4" font-size="12" font-weight="700" fill="#22C55E" text-anchor="middle">Dec 2026: +90 (1500 Total!)</text>
+        <text x="0" y="4" font-size="12" font-weight="700" fill="#22C55E" text-anchor="middle">Dec 2026: +105 (1515 Total!)</text>
       </g>
     </g>
 
